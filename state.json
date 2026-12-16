@@ -2819,6 +2819,27 @@
    "title": "Työnantajan sairausvakuutusmaksu",
    "url": "https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/338440/tyonantajan-sairausvakuutusmaksu3/"
   },
+  "https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/338472/vakuutetun-sairausvakuutusmaksu3": {
+   "api_date": "16.12.2026",
+   "category": "verohallinto",
+   "confidence": "varma",
+   "date": "2026-12-16",
+   "date_label": "antopäivä 16.12.2026",
+   "dnro": "VH/6406/00.01.00/2026",
+   "first_seen": "2026-12-16",
+   "fp_ambiguous": false,
+   "fp_loose": "",
+   "fp_strict": "",
+   "keywords": "",
+   "kind": "ohjeen",
+   "last_seen": "2026-12-16",
+   "matched": [],
+   "revised": false,
+   "source_id": "vero-ohjeet",
+   "source_name": "Verohallinnon ohjeet",
+   "title": "Vakuutetun sairausvakuutusmaksu",
+   "url": "https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/338472/vakuutetun-sairausvakuutusmaksu3/"
+  },
   "https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/364733/kiinteiston-kaypa-arvo-kiinteistoverotuksessa": {
    "api_date": "28.4.2026",
    "category": "verohallinto",
@@ -3028,6 +3049,27 @@
    "source_name": "Verohallinnon ohjeet",
    "title": "UPM-Kymmene Oyj:n osittaisjakautumisessa syntyneen WISA Group Oyj:n ja UPM-Kymmene Oyj:n osakkeiden hankintamenon määrittäminen verotuksessa",
    "url": "https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/387568/upm-kymmene-oyjn-osittaisjakautumisessa-syntyneen-wisa-group-oyjn-ja-upm-kymmene-oyjn-osakkeiden-hankintamenon-maarittaminen-verotuksessa/"
+  },
+  "https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/387630/raportoivan-kryptovarapalvelun-tarjoajan-tiedonantovelvollisuus-carfdac8-ja-ficarf": {
+   "api_date": "16.12.2026",
+   "category": "verohallinto",
+   "confidence": "varma",
+   "date": "2026-12-16",
+   "date_label": "antopäivä 15.12.2026, päivitetty 16.12.2026",
+   "dnro": "VH/4894/00.01.00/2026",
+   "first_seen": "2026-12-16",
+   "fp_ambiguous": false,
+   "fp_loose": "",
+   "fp_strict": "",
+   "keywords": "",
+   "kind": "ohjeen",
+   "last_seen": "2026-12-16",
+   "matched": [],
+   "revised": false,
+   "source_id": "vero-ohjeet",
+   "source_name": "Verohallinnon ohjeet",
+   "title": "Raportoivan kryptovarapalvelun tarjoajan tiedonantovelvollisuus (CARF/DAC8 ja FICARF)",
+   "url": "https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/387630/raportoivan-kryptovarapalvelun-tarjoajan-tiedonantovelvollisuus-carfdac8-ja-ficarf/"
   },
   "https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/47758/tuloverotuksen-julkiset-tiedot-verovuosi-2025": {
    "api_date": "29.10.2026",
@@ -4626,6 +4668,6 @@
    "url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/63500/verohallinnon-paatos-saantojen-vastaisesti-tai-muuta-kuin-kaupallista-myyntia-varten-maahantuodun-muun-tupakkaa-sisaltavan-tuotteen-verotusarvosta9/"
   }
  },
- "last_run": "2026-12-16T04:41:27+02:00",
+ "last_run": "2026-12-16T18:07:16+02:00",
  "last_run_date": "2026-12-16"
 }
