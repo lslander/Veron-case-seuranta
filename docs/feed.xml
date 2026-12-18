@@ -5,7 +5,21 @@
     <link>https://lslander.github.io/Veron-case-seuranta/</link>
     <description>Verohallinnon ohjeet ja päätökset, KVL, KHO ja hallinto-oikeudet</description>
     <language>fi</language>
-    <lastBuildDate>Thu, 17 Dec 2026 15:51:55 +0200</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:27:37 +0200</lastBuildDate>
+    <item>
+      <title>Yritysvarallisuuden arvostaminen perintö- ja lahjaverotuksessa</title>
+      <link>https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/152995/yritysvarallisuuden-arvostaminen-perinto-ja-lahjaverotuksessa/</link>
+      <guid isPermaLink="true">https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/152995/yritysvarallisuuden-arvostaminen-perinto-ja-lahjaverotuksessa/</guid>
+      <description>Verohallinnon ohjeet · antopäivä 18.12.2026</description>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Ahvenanmaan verotus</title>
+      <link>https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/48911/ahvenanmaan-verotus11/</link>
+      <guid isPermaLink="true">https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/48911/ahvenanmaan-verotus11/</guid>
+      <description>Verohallinnon ohjeet · antopäivä 17.12.2026</description>
+      <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>KHO:2026:103</title>
       <link>https://www.kho.fi/paatokset/kho2026103/</link>
@@ -551,20 +565,6 @@
       <guid isPermaLink="true">https://www.kho.fi/paatokset/kho202674/</guid>
       <description>KHO:n vuosikirjaratkaisut · annettu 17.9.2026 · Arvonlisävero – Palvelun myynti – Leasingvuokraus – Leasingkohteen vakuuttaminen – Liittymisperiaate</description>
       <pubDate>Thu, 17 Sep 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>KHO:2026:72</title>
-      <link>https://www.kho.fi/paatokset/kho202672/</link>
-      <guid isPermaLink="true">https://www.kho.fi/paatokset/kho202672/</guid>
-      <description>KHO:n vuosikirjaratkaisut · annettu 15.9.2026 · Perintöverotus – Sukupolvenvaihdoshuojennus – Yritysvarallisuus – Taseen avaaminen – Oikeudenkäynnin viivästymisen hyvittäminen</description>
-      <pubDate>Tue, 15 Sep 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>KVL:2026/24</title>
-      <link>https://www.vero.fi/syventavat-vero-ohjeet/ennakkoratkaisut/375581/kvl0242025/</link>
-      <guid isPermaLink="true">https://www.vero.fi/syventavat-vero-ohjeet/ennakkoratkaisut/375581/kvl0242025/</guid>
-      <description>KVL:n ennakkoratkaisut · antopäivä 25.8.2026, päivitetty 15.9.2026 · Henkilökohtaisen tulon verotus, Kapitalisaatiosopimuksen jakaminen</description>
-      <pubDate>Tue, 15 Sep 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
