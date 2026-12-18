@@ -2804,6 +2804,27 @@
    "title": "Kiinteistö- ja asuntovarallisuuden arvostaminen perintö- ja lahjaverotuksessa",
    "url": "https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/152978/kiinteisto-ja-asuntovarallisuuden-arvostaminen-perinto-ja-lahjaverotuksessa3/"
   },
+  "https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/152986/maatilan-arvostaminen-perinto-ja-lahjaverotuksessa3": {
+   "api_date": "18.12.2026",
+   "category": "verohallinto",
+   "confidence": "varma",
+   "date": "2026-12-18",
+   "date_label": "antopäivä 18.12.2026",
+   "dnro": "VH/6594/00.01.00/2026",
+   "first_seen": "2026-12-18",
+   "fp_ambiguous": false,
+   "fp_loose": "",
+   "fp_strict": "",
+   "keywords": "",
+   "kind": "ohjeen",
+   "last_seen": "2026-12-18",
+   "matched": [],
+   "revised": false,
+   "source_id": "vero-ohjeet",
+   "source_name": "Verohallinnon ohjeet",
+   "title": "Maatilan arvostaminen perintö- ja lahjaverotuksessa",
+   "url": "https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/152986/maatilan-arvostaminen-perinto-ja-lahjaverotuksessa3/"
+  },
   "https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/152988/sijoitustuotteiden-arvostaminen-perinto-ja-lahjaverotuksessa2": {
    "api_date": "17.12.2026",
    "category": "verohallinto",
@@ -4863,6 +4884,6 @@
    "url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/63500/verohallinnon-paatos-saantojen-vastaisesti-tai-muuta-kuin-kaupallista-myyntia-varten-maahantuodun-muun-tupakkaa-sisaltavan-tuotteen-verotusarvosta9/"
   }
  },
- "last_run": "2026-12-18T13:27:37+02:00",
+ "last_run": "2026-12-18T14:04:54+02:00",
  "last_run_date": "2026-12-18"
 }
