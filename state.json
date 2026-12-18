@@ -4149,13 +4149,13 @@
    "url": "https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/89754/ahvenanmaan-mediamaksu5/"
   },
   "https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/perinto-ja-lahjaverotuksen-arvostamista-koskevien-ohjeiden-koontisivu": {
-   "api_date": "17.12.2026",
+   "api_date": "18.12.2026",
    "category": "verohallinto",
    "confidence": "varma",
-   "date": "2026-12-17",
-   "date_label": "antopäivä 18.12.2025, päivitetty 17.12.2026",
+   "date": "2026-12-18",
+   "date_label": "antopäivä 16.12.2026, päivitetty 18.12.2026",
    "dnro": "",
-   "first_seen": "2026-12-17",
+   "first_seen": "2026-12-18",
    "fp_ambiguous": false,
    "fp_loose": "",
    "fp_strict": "",
@@ -4163,7 +4163,7 @@
    "kind": "ohjeen",
    "last_seen": "2026-12-18",
    "matched": [],
-   "revised": false,
+   "revised": true,
    "source_id": "vero-ohjeet",
    "source_name": "Verohallinnon ohjeet",
    "title": "Perintö- ja lahjaverotuksen arvostamista koskevien ohjeiden koontisivu",
@@ -4884,6 +4884,6 @@
    "url": "https://www.vero.fi/syventavat-vero-ohjeet/paatokset/63500/verohallinnon-paatos-saantojen-vastaisesti-tai-muuta-kuin-kaupallista-myyntia-varten-maahantuodun-muun-tupakkaa-sisaltavan-tuotteen-verotusarvosta9/"
   }
  },
- "last_run": "2026-12-18T14:04:54+02:00",
+ "last_run": "2026-12-18T15:28:29+02:00",
  "last_run_date": "2026-12-18"
 }
