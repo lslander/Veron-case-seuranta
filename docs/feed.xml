@@ -5,7 +5,28 @@
     <link>https://lslander.github.io/Veron-case-seuranta/</link>
     <description>Verohallinnon ohjeet ja päätökset, KVL, KHO ja hallinto-oikeudet</description>
     <language>fi</language>
-    <lastBuildDate>Fri, 25 Dec 2026 16:22:08 +0200</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 16:33:47 +0200</lastBuildDate>
+    <item>
+      <title>Lahjoitusvähennys henkilöverotuksessa</title>
+      <link>https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/48559/lahjoitusvahennys-henkiloverotuksessa/</link>
+      <guid isPermaLink="true">https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/48559/lahjoitusvahennys-henkiloverotuksessa/</guid>
+      <description>Verohallinnon ohjeet · antopäivä 28.12.2026</description>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sivullisilmoittajan laiminlyöntimaksu vuosi-ilmoitusvelvoitteista verovuodelta 2026</title>
+      <link>https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/48329/sivullisilmoittajan-laiminlyontimaksu-vuosi-ilmoitusvelvoitteista-verovuodelta-2026/</link>
+      <guid isPermaLink="true">https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/48329/sivullisilmoittajan-laiminlyontimaksu-vuosi-ilmoitusvelvoitteista-verovuodelta-2026/</guid>
+      <description>Verohallinnon ohjeet · antopäivä 22.12.2026, päivitetty 28.12.2026</description>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Laiminlyöntimaksu verotusmenettelystä annetun lain 14 f, 17 a, 17 c ja 17 e - g §:ssä säädettyjen velvoitteiden osalta</title>
+      <link>https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/279557/laiminlyontimaksu-verotusmenettelysta-annetun-lain-14-f-17-a-17-c-ja-17-e-g-ssa-saadettyjen-velvoitteiden-osalta/</link>
+      <guid isPermaLink="true">https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/279557/laiminlyontimaksu-verotusmenettelysta-annetun-lain-14-f-17-a-17-c-ja-17-e-g-ssa-saadettyjen-velvoitteiden-osalta/</guid>
+      <description>Verohallinnon ohjeet · antopäivä 22.12.2026, päivitetty 28.12.2026</description>
+      <pubDate>Mon, 28 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Pitkäaikaissäästämissopimuksen ja yksityishenkilön ottaman vapaaehtoisen yksilöllisen eläkevakuutuksen verotus</title>
       <link>https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/48212/pitkaaikaissaastamissopimuksen-ja-yksityishenkilon-ottaman-vapaaehtoisen-yksilollisen-elakevakuutuksen-verotus3/</link>
@@ -544,27 +565,6 @@
       <guid isPermaLink="true">https://www.kho.fi/paatokset/kho202681/</guid>
       <description>KHO:n vuosikirjaratkaisut · annettu 7.10.2026 · Arvonlisävero – Verollinen myynti – Poikkeukset myynnin verollisuudesta – Rahoituspalvelu – Luotonantajan myymien luottojen hallinnointipalvelut – Euroopan unionin tuomioistuimen antama ennakkoratkaisu</description>
       <pubDate>Wed, 07 Oct 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Turun HAO 1.10.2026 1942/2026</title>
-      <link>https://www.finlex.fi/fi/oikeuskaytanto/hallinto-oikeudet/2026/turku/1942</link>
-      <guid isPermaLink="true">https://www.finlex.fi/fi/oikeuskaytanto/hallinto-oikeudet/2026/turku/1942</guid>
-      <description>Hallinto-oikeuksien ratkaisut (Finlex) · annettu 1.10.2026 · Ennakkoperintä – Hinnanerosopimus – Negatiivinen hinnanero – Tulonhankkimismeno</description>
-      <pubDate>Wed, 07 Oct 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>KHO:2026:80</title>
-      <link>https://www.kho.fi/paatokset/kho202680/</link>
-      <guid isPermaLink="true">https://www.kho.fi/paatokset/kho202680/</guid>
-      <description>KHO:n vuosikirjaratkaisut · annettu 6.10.2026 · Varainsiirtovero – Julkisen kaupankäynnin kohteeksi otettu arvopaperi – Kiinteä rahavastike – Verovapaus – Sanamuodon mukainen tulkinta</description>
-      <pubDate>Tue, 06 Oct 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>KVL:2026/22</title>
-      <link>https://www.vero.fi/syventavat-vero-ohjeet/ennakkoratkaisut/377073/kvl0222026/</link>
-      <guid isPermaLink="true">https://www.vero.fi/syventavat-vero-ohjeet/ennakkoratkaisut/377073/kvl0222026/</guid>
-      <description>KVL:n ennakkoratkaisut · antopäivä 21.8.2026, päivitetty 5.10.2026 · Arvonlisävero, Hammasproteesi, Poraohjain, AVL 36 §;n 5 kohdan soveltaminen</description>
-      <pubDate>Tue, 06 Oct 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
