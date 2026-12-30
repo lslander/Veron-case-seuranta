@@ -5,7 +5,14 @@
     <link>https://lslander.github.io/Veron-case-seuranta/</link>
     <description>Verohallinnon ohjeet ja päätökset, KVL, KHO ja hallinto-oikeudet</description>
     <language>fi</language>
-    <lastBuildDate>Tue, 29 Dec 2026 17:29:32 +0200</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 14:57:17 +0200</lastBuildDate>
+    <item>
+      <title>Henkilökuntaedut verotuksessa</title>
+      <link>https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/62486/henkilokuntaedut-verotuksessa10/</link>
+      <guid isPermaLink="true">https://www.vero.fi/syventavat-vero-ohjeet/ohje-hakusivu/62486/henkilokuntaedut-verotuksessa10/</guid>
+      <description>Verohallinnon ohjeet · antopäivä 30.12.2026</description>
+      <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Verohallinnon päätös veroilmoituksessa annettavista tiedoista</title>
       <link>https://www.vero.fi/syventavat-vero-ohjeet/paatokset/62189/verohallinnon-paatos-veroilmoituksessa-annettavista-tiedoista9/</link>
@@ -558,13 +565,6 @@
       <guid isPermaLink="true">https://www.vero.fi/syventavat-vero-ohjeet/ennakkoratkaisut/377701/kvl0342026/</guid>
       <description>KVL:n ennakkoratkaisut · antopäivä 24.9.2026, päivitetty 9.10.2026 · Elinkeinotulon verotus, Osakevaihto, Julkinen ostotarjous, Vastike</description>
       <pubDate>Mon, 12 Oct 2026 09:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Verohallinnon päätös rakennusmaan verotusarvon laskentaperusteista</title>
-      <link>https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47235/verohallinnon-paatos-rakennusmaan-verotusarvon-laskentaperusteista3/</link>
-      <guid isPermaLink="true">https://www.vero.fi/syventavat-vero-ohjeet/paatokset/47235/verohallinnon-paatos-rakennusmaan-verotusarvon-laskentaperusteista3/</guid>
-      <description>Verohallinnon päätökset · antopäivä 7.10.2026</description>
-      <pubDate>Thu, 08 Oct 2026 09:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
